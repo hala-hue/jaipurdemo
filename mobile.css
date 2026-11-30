@@ -1,0 +1,14 @@
+html { -webkit-text-size-adjust:100%; }
+body { overflow-x:clip; }
+button,a,input,textarea { touch-action:manipulation; }
+@media(max-width:767px){
+ input,textarea,select { font-size:16px!important; }
+ input:not([type=checkbox]),textarea { min-height:44px; }
+ .music-fab { right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom)); }
+ form { padding:24px!important; }
+ .jk-wrap { max-width:100%; }
+}
+@media(prefers-reduced-motion:reduce){
+ html { scroll-behavior:auto!important; }
+ .petal,.ld-boat-path,.ld-boat-bob,.flicker { animation:none!important; }
+}
