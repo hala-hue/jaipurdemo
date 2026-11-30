@@ -16,3 +16,8 @@ there is no local RSVP database. No messages were sent during verification.
 
 Start the server with: node server.cjs
 Stop it by stopping the corresponding Node process.
+
+Vercel deployment
+Run npm run build to copy browser assets into dist/.
+vercel.json selects the static framework and dist output directory.
+The localhost server is intentionally excluded from the deployment output.

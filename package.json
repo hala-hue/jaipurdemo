@@ -1,1 +1,1 @@
-{"name":"udaipur-wedding-local","private":true,"scripts":{"start":"node server.cjs"}}
+{"name":"udaipur-wedding-local","private":true,"scripts":{"start":"node server.cjs","build":"node build.cjs"}}
