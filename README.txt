@@ -10,9 +10,7 @@ uncompiled React source project. mobile.css contains the mobile refinements.
 Optimized WebP copies reduce referenced image bytes by approximately 67%.
 Original image files are also retained for editing/reference.
 
-Google Fonts needs internet. Maps, calendar and WhatsApp links retain the
-original destinations. RSVP opens WhatsApp to the original site's number;
-there is no local RSVP database. No messages were sent during verification.
+Google Fonts needs internet. Maps links retain the original destinations. The RSVP section has been removed.
 
 Start the server with: node server.cjs
 Stop it by stopping the corresponding Node process.
